@@ -584,7 +584,7 @@
     "sourceScope": "Dependency override, lockfile, license/SBOM and version metadata only; skill instruction files unchanged.",
     "privateSourceRevision": "506e2d69a1297388a59873db9de225fa58590244",
     "lockSha256": "75a3b4dec77da15caa83cd269f900b9f215ebd20e545987e53242175a3ff66ab",
-    "candidateRevision": "pending",
+    "candidateRevision": "8840604309228e9429aac026e91633bead4e088a",
     "tests": {
       "packageTests": 60,
       "oracleCases": 41,
@@ -599,8 +599,8 @@
     },
     "stdioSmoke": "Both bundled synthetic MCP servers initialized, listed tools and answered get_user_capabilities over stdio with SDK 1.32.0; no model or remote X1 call.",
     "qualificationScope": "Current package tests, deterministic oracle and mutation cases, zero-finding dependency audit, local stdio protocol smoke checks, and exact disabled remote candidate fresh installation and upgrade. Reporting metadata follows that candidate. Final-commit remote install and stable-main receipts are recorded in the release pull request; historical signed release receipts do not qualify these bytes.",
-    "nativeHost": "pending",
-    "remoteUpgrade": "pending"
+    "nativeHost": "Claude Code 2.1.334 remote fresh candidate install: all 81 files match 8840604309228e9429aac026e91633bead4e088a, six skills, disabled; no model or connected workflow.",
+    "remoteUpgrade": "Claude Code 2.1.334 remote upgrade from 0.6.2 to candidate 8840604309228e9429aac026e91633bead4e088a: all 81 files match, six skills, disabled state preserved; no model or connected workflow."
   },
   "historicalDependencySecurityQualificationV053": {
     "status": "source_inventory_tests_and_isolated_local_install_verified_remote_install_pending",
