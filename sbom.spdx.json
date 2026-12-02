@@ -1,15 +1,15 @@
 {
   "creationInfo": {
-    "created": "2026-11-16T20:18:18Z",
+    "created": "2026-12-02T19:54:20Z",
     "creators": [
       "Organization: Lever Wealth LLC",
-      "Tool: x1-agent-skills-dependency-release-0.6.2"
+      "Tool: x1-agent-skills-dependency-release-0.6.3"
     ],
     "licenseListVersion": "3.26"
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://github.com/x1wealth/x1-agent-skills/sbom/0.6.2",
-  "name": "x1-agent-skills-0.6.2",
+  "documentNamespace": "https://github.com/x1wealth/x1-agent-skills/sbom/0.6.3",
+  "name": "x1-agent-skills-0.6.3",
   "packages": [
     {
       "copyrightText": "Copyright 2026 Lever Wealth LLC",
@@ -19,7 +19,7 @@
       "licenseDeclared": "Apache-2.0",
       "name": "x1-agent-skills",
       "SPDXID": "SPDXRef-Package-x1-agent-skills",
-      "versionInfo": "0.6.2"
+      "versionInfo": "0.6.3"
     },
     {
       "downloadLocation": "NOASSERTION",
@@ -162,8 +162,8 @@
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "name": "cross-spawn",
-      "SPDXID": "SPDXRef-Package-cross-spawn-7.0.6",
-      "versionInfo": "7.0.6"
+      "SPDXID": "SPDXRef-Package-cross-spawn-7.1.0",
+      "versionInfo": "7.1.0"
     },
     {
       "downloadLocation": "NOASSERTION",
@@ -927,7 +927,7 @@
       "spdxElementId": "SPDXRef-Package-x1-agent-skills"
     },
     {
-      "relatedSpdxElement": "SPDXRef-Package-cross-spawn-7.0.6",
+      "relatedSpdxElement": "SPDXRef-Package-cross-spawn-7.1.0",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-x1-agent-skills"
     },
