@@ -79,7 +79,7 @@
     {
       "license": "MIT",
       "name": "cross-spawn",
-      "version": "7.0.6"
+      "version": "7.1.0"
     },
     {
       "license": "MIT",
@@ -463,5 +463,5 @@
     }
   ],
   "source": "plugins/x1-agent-skills/pnpm-lock.yaml",
-  "version": "0.6.2"
+  "version": "0.6.3"
 }
