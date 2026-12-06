@@ -563,7 +563,7 @@
   },
   "publicBaseline": "5aead3495cd6b03857b9842ecc1a46d9d68f0a8d",
   "dependencySecurityQualification": {
-    "status": "source_tests_audit_and_stdio_verified_remote_install_pending",
+    "status": "source_tests_audit_and_disabled_remote_candidate_install_verified",
     "versions": {
       "@modelcontextprotocol/sdk": "1.32.0",
       "zod": "4.6.6",
@@ -584,6 +584,7 @@
     "sourceScope": "Dependency override, lockfile, license/SBOM and version metadata only; skill instruction files unchanged.",
     "privateSourceRevision": "3434d8caef1a3e1acc4359a7796ffee2ee51f33e",
     "lockSha256": "71b9b2c04ab210765e48d4a543ec926990b968ec71f32ef94319e0e61e1adf18",
+    "candidateRevision": "a936d443b61e2102a3838e9800b10afc1b3af18c",
     "tests": {
       "packageTests": 60,
       "builderAdapterTests": 13,
@@ -591,16 +592,16 @@
       "negativeMutations": 74
     },
     "audit": {
-      "info": 0,
-      "low": 0,
-      "moderate": 0,
+      "critical": 0,
       "high": 0,
-      "critical": 0
+      "moderate": 0,
+      "low": 0,
+      "info": 0
     },
     "stdioSmoke": "Both bundled synthetic MCP servers initialized, listed tools and answered get_user_capabilities over stdio with SDK 1.32.0; no model or remote X1 call.",
-    "qualificationScope": "Frozen install, package tests, deterministic oracle and mutation cases, full and production dependency audits, and local synthetic stdio protocol smoke checks. Final-commit remote installation remains a merge gate. Historical signed release receipts apply to the artifact they identify.",
-    "nativeHost": "pending",
-    "remoteUpgrade": "pending"
+    "qualificationScope": "Frozen install, package tests, deterministic oracle and mutation cases, full and production dependency audits, local synthetic stdio protocol smoke checks, and disabled remote candidate fresh installation and upgrade. The recorded host checks apply to the candidate revision. Final-commit remote installation remains a merge gate. Historical signed release receipts apply to the artifact they identify.",
+    "nativeHost": "Claude Code 2.1.337 remote fresh install of a936d443b61e2102a3838e9800b10afc1b3af18c matched all 81 files, discovered six skills and stayed disabled. No model or connected workflow ran.",
+    "remoteUpgrade": "Claude Code 2.1.337 remote upgrade from 0.6.3 to a936d443b61e2102a3838e9800b10afc1b3af18c matched all 81 files, discovered six skills and preserved the disabled state. No model or connected workflow ran."
   },
   "historicalDependencySecurityQualificationV053": {
     "status": "source_inventory_tests_and_isolated_local_install_verified_remote_install_pending",
