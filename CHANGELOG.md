@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.4 - 2026-12-06
+
+- Raise `cross-spawn` to 7.1.1, published 2026-11-28T23:09Z, to fix GHSA-w3gc-668g-rf8f (CVE-2026-137197), a Windows command injection advisory. The MCP SDK pulls it in. The SDK's sole in-repo stdio client, `scripts/mock-x1-k1-household.test.mjs`, runs Node through `process.execPath`, a plain executable path. The lockfile matches the private export template at X1 master `3434d8caef1a3e1acc4359a7796ffee2ee51f33e` (PR6238). The license inventory, SBOM and plugin file hashes reflect the new dependency graph. Skill instructions and the disabled-by-default connection are unchanged.
+
 ## 0.6.3 - 2026-12-02
 
 - Raise `cross-spawn` to 7.1.0 through a package override, fixing GHSA-ghv9-86vm-4v8m (CVE-2026-137199: command injection on Windows when spawning batch files). It comes in through the MCP SDK; the bundled synthetic servers use stdio and spawn no batch files. The lockfile matches the private export template, and the license inventory, SBOM and plugin file hashes describe the new graph. Skill instructions and the disabled-by-default connection are unchanged.

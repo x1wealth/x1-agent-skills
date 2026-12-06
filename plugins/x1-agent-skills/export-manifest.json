@@ -5,12 +5,12 @@
     {
       "bytes": 991,
       "path": ".claude-plugin/plugin.json",
-      "sha256": "dcf2764c576b0d51b5bbad4fe7b295fae3dcc85f92f36ca7bfb65713f6ad0525"
+      "sha256": "e06f8546b68ab0020c5167a273e29d0d48a6e2f0f83b1e34541fe2bddeeda961"
     },
     {
       "bytes": 1956,
       "path": ".codex-plugin/plugin.json",
-      "sha256": "34bde568cf85c224b7f53a444f75fcc350b7f867a40be03b538b8449db3bcd54"
+      "sha256": "b84a74839b526476642eed755af8f7ba012884e09d6e3099c173a202e6fc5f2b"
     },
     {
       "bytes": 2771,
@@ -45,12 +45,12 @@
     {
       "bytes": 1734,
       "path": "package.json",
-      "sha256": "61f8072e3f24f20036c8d0e20e0dd4f40a95bcc2e6ab81a1fa09ca6c538a0b81"
+      "sha256": "d3d523abc1f13f20ad47d6039a71b0ec5ed1005bdab67767da3743732bca6509"
     },
     {
       "bytes": 23972,
       "path": "pnpm-lock.yaml",
-      "sha256": "75a3b4dec77da15caa83cd269f900b9f215ebd20e545987e53242175a3ff66ab"
+      "sha256": "71b9b2c04ab210765e48d4a543ec926990b968ec71f32ef94319e0e61e1adf18"
     },
     {
       "bytes": 15016,
@@ -504,8 +504,8 @@
       "target": "skills/handle-capital-call/references/current-x1-contract.md"
     }
   ],
-  "sourceRevision": "6c0926d1eaa18bdf27ecb4e9c5e04b871858961e",
-  "version": "0.6.3",
+  "sourceRevision": "5aead3495cd6b03857b9842ecc1a46d9d68f0a8d",
+  "version": "0.6.4",
   "supplementalSkillQualification": {
     "build-with-x1": {
       "status": "source_reviewed_and_disabled_candidate_install_checked",
@@ -561,9 +561,9 @@
       "sourceBranchRevision": "3337301470c90f70882623c71f5b865609a72b77"
     }
   },
-  "publicBaseline": "6c0926d1eaa18bdf27ecb4e9c5e04b871858961e",
+  "publicBaseline": "5aead3495cd6b03857b9842ecc1a46d9d68f0a8d",
   "dependencySecurityQualification": {
-    "status": "source_tests_audit_and_disabled_remote_candidate_install_verified",
+    "status": "source_tests_audit_and_stdio_verified_remote_install_pending",
     "versions": {
       "@modelcontextprotocol/sdk": "1.32.0",
       "zod": "4.6.6",
@@ -574,33 +574,33 @@
       "qs": "6.16.1",
       "proxy-addr": "2.0.8",
       "@hono/node-server": "2.1.6",
-      "cross-spawn": "7.1.0"
+      "cross-spawn": "7.1.1"
     },
     "advisories": {
-      "GHSA-ghv9-86vm-4v8m": "cross-spawn >=7.0.0 <7.1.0 (CVE-2026-137199); patched 7.1.0; resolved 7.1.0"
+      "GHSA-w3gc-668g-rf8f": "cross-spawn >=7.0.0 <7.1.1 (CVE-2026-137197); patched 7.1.1; resolved 7.1.1"
     },
     "historicalReleaseReceiptsApply": false,
     "connectedWorkflow": "not_run",
     "sourceScope": "Dependency override, lockfile, license/SBOM and version metadata only; skill instruction files unchanged.",
-    "privateSourceRevision": "506e2d69a1297388a59873db9de225fa58590244",
-    "lockSha256": "75a3b4dec77da15caa83cd269f900b9f215ebd20e545987e53242175a3ff66ab",
-    "candidateRevision": "8840604309228e9429aac026e91633bead4e088a",
+    "privateSourceRevision": "3434d8caef1a3e1acc4359a7796ffee2ee51f33e",
+    "lockSha256": "71b9b2c04ab210765e48d4a543ec926990b968ec71f32ef94319e0e61e1adf18",
     "tests": {
       "packageTests": 60,
+      "builderAdapterTests": 13,
       "oracleCases": 41,
       "negativeMutations": 74
     },
     "audit": {
-      "critical": 0,
-      "high": 0,
-      "moderate": 0,
+      "info": 0,
       "low": 0,
-      "info": 0
+      "moderate": 0,
+      "high": 0,
+      "critical": 0
     },
     "stdioSmoke": "Both bundled synthetic MCP servers initialized, listed tools and answered get_user_capabilities over stdio with SDK 1.32.0; no model or remote X1 call.",
-    "qualificationScope": "Current package tests, deterministic oracle and mutation cases, zero-finding dependency audit, local stdio protocol smoke checks, and exact disabled remote candidate fresh installation and upgrade. Reporting metadata follows that candidate. Final-commit remote install and stable-main receipts are recorded in the release pull request; historical signed release receipts do not qualify these bytes.",
-    "nativeHost": "Claude Code 2.1.334 remote fresh candidate install: all 81 files match 8840604309228e9429aac026e91633bead4e088a, six skills, disabled; no model or connected workflow.",
-    "remoteUpgrade": "Claude Code 2.1.334 remote upgrade from 0.6.2 to candidate 8840604309228e9429aac026e91633bead4e088a: all 81 files match, six skills, disabled state preserved; no model or connected workflow."
+    "qualificationScope": "Frozen install, package tests, deterministic oracle and mutation cases, full and production dependency audits, and local synthetic stdio protocol smoke checks. Final-commit remote installation remains a merge gate. Historical signed release receipts apply to the artifact they identify.",
+    "nativeHost": "pending",
+    "remoteUpgrade": "pending"
   },
   "historicalDependencySecurityQualificationV053": {
     "status": "source_inventory_tests_and_isolated_local_install_verified_remote_install_pending",
@@ -778,5 +778,45 @@
     "qualificationScope": "Current package tests, deterministic oracle and mutation cases, zero-finding dependency audit, local stdio protocol smoke checks, and exact disabled remote candidate fresh installation and upgrade. Reporting metadata follows that candidate. Final-commit remote install and stable-main receipts are recorded in the release pull request; historical signed release receipts do not qualify these bytes.",
     "nativeHost": "Claude Code 2.1.325 remote fresh candidate install: all 81 files match 7658a50790b5bcd6a5c522c2b89a6003fdfeb30e, six skills, disabled; no model or connected workflow.",
     "remoteUpgrade": "Claude Code 2.1.325 remote upgrade from 0.6.1 to candidate 7658a50790b5bcd6a5c522c2b89a6003fdfeb30e: all 81 files match, six skills, disabled state preserved; no model or connected workflow."
+  },
+  "historicalDependencySecurityQualificationV063": {
+    "status": "source_tests_audit_and_disabled_remote_candidate_install_verified",
+    "versions": {
+      "@modelcontextprotocol/sdk": "1.32.0",
+      "zod": "4.6.6",
+      "body-parser": "2.4.0",
+      "fast-uri": "3.1.9",
+      "hono": "4.13.17",
+      "ip-address": "10.7.4",
+      "qs": "6.16.1",
+      "proxy-addr": "2.0.8",
+      "@hono/node-server": "2.1.6",
+      "cross-spawn": "7.1.0"
+    },
+    "advisories": {
+      "GHSA-ghv9-86vm-4v8m": "cross-spawn >=7.0.0 <7.1.0 (CVE-2026-137199); patched 7.1.0; resolved 7.1.0"
+    },
+    "historicalReleaseReceiptsApply": false,
+    "connectedWorkflow": "not_run",
+    "sourceScope": "Dependency override, lockfile, license/SBOM and version metadata only; skill instruction files unchanged.",
+    "privateSourceRevision": "506e2d69a1297388a59873db9de225fa58590244",
+    "lockSha256": "75a3b4dec77da15caa83cd269f900b9f215ebd20e545987e53242175a3ff66ab",
+    "candidateRevision": "8840604309228e9429aac026e91633bead4e088a",
+    "tests": {
+      "packageTests": 60,
+      "oracleCases": 41,
+      "negativeMutations": 74
+    },
+    "audit": {
+      "critical": 0,
+      "high": 0,
+      "moderate": 0,
+      "low": 0,
+      "info": 0
+    },
+    "stdioSmoke": "Both bundled synthetic MCP servers initialized, listed tools and answered get_user_capabilities over stdio with SDK 1.32.0; no model or remote X1 call.",
+    "qualificationScope": "Current package tests, deterministic oracle and mutation cases, zero-finding dependency audit, local stdio protocol smoke checks, and exact disabled remote candidate fresh installation and upgrade. Reporting metadata follows that candidate. Final-commit remote install and stable-main receipts are recorded in the release pull request; historical signed release receipts do not qualify these bytes.",
+    "nativeHost": "Claude Code 2.1.334 remote fresh candidate install: all 81 files match 8840604309228e9429aac026e91633bead4e088a, six skills, disabled; no model or connected workflow.",
+    "remoteUpgrade": "Claude Code 2.1.334 remote upgrade from 0.6.2 to candidate 8840604309228e9429aac026e91633bead4e088a: all 81 files match, six skills, disabled state preserved; no model or connected workflow."
   }
 }
