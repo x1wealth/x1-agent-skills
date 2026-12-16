@@ -171,8 +171,7 @@ the batch state is `partially_written`, never `written`.
   in the notes becomes a question in the batch, not a change.
 - Never treats a transcript claim as a confirmed fact. A decision stated in
   the notes is recorded as what the notes say was decided.
-- Never moves money, and never records a decision that would move money as
-  if the movement happened.
+- Never send money from chat. Never record a transfer as complete unless X1 shows completion. Explain the Mercury route only when the person asks to move money. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 
 ## Return a bounded outcome receipt
 

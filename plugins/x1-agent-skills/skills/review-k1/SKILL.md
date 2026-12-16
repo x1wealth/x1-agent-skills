@@ -1,6 +1,6 @@
 ---
 name: review-k1
-description: Review Schedule K-1s against the household's X1 record. Use when a K-1 arrives, when someone asks which entity a K-1 belongs to, whether it matches last year or the operating agreement, what is still missing for the tax year, or what to send the CPA. Reads and drafts by default; it can file a K-1 under an entity in X1 or send a request only as a separate step the person approves. It never files a tax return, gives tax advice, or moves money.
+description: Review Schedule K-1s against the household's X1 record. Use when a K-1 arrives, when someone asks which entity a K-1 belongs to, whether it matches last year or the operating agreement, what is still missing for the tax year, or what to send the CPA. Reads and drafts by default. Filing a K-1 under an entity or sending a request requires separate approval. It never files a tax return, gives tax advice or sends money.
 metadata:
   version: 2026-09-25
 ---
@@ -369,7 +369,7 @@ that client's own reads. A client with nothing on file is a row that says so.
 
 - No tax return preparation, tax advice, or statement of what is deductible,
   owed, or refundable. No outside basis, at-risk, or passive calculations.
-- No money movement and no payment instructions.
+- Never send money from chat, give payment instructions or trade. Never record a transfer as complete unless X1 shows completion. Explain the Mercury route only when the person asks to move money. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 - No contact with an issuer, fund administrator, or professional without the
   household's approval in X1.
 - No refiling of a K-1 to resolve a recipient conflict.

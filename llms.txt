@@ -52,8 +52,10 @@ Preferred entry points:
 
 ## Claim boundary
 
-The repository is an open client-side skill and synthetic evaluation package.
-It is not a self-hostable X1 service, a wallet, a trading agent, or permission to
-move money. Public named-host evaluations use only the included synthetic MCP
+This repository contains client-side skills and synthetic evaluations. It is not a self-hostable X1 service, a wallet, a trading agent or permission to send money from chat.
+
+A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. X1 never trades or gives licensed tax, legal or investment advice.
+
+Public named-host evaluations use only the included synthetic MCP
 server. The linked cross-host trace is bounded product proof, not customer or
 production-use evidence.

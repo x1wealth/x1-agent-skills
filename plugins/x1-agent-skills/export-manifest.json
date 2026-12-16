@@ -3,29 +3,29 @@
   "contractId": "x1.agent-skills-public-plugin.v1",
   "files": [
     {
-      "bytes": 991,
+      "bytes": 1431,
       "path": ".claude-plugin/plugin.json",
-      "sha256": "e06f8546b68ab0020c5167a273e29d0d48a6e2f0f83b1e34541fe2bddeeda961"
+      "sha256": "5a54a74c211b61d0e81b4100d01756c9f66aa177da139697401d0e37726df968"
     },
     {
-      "bytes": 1956,
+      "bytes": 1988,
       "path": ".codex-plugin/plugin.json",
-      "sha256": "b84a74839b526476642eed755af8f7ba012884e09d6e3099c173a202e6fc5f2b"
+      "sha256": "c6a748c74787927db212dbb6e576fd25b94f33f74411242839b2311838673023"
     },
     {
-      "bytes": 2771,
+      "bytes": 2821,
       "path": "GROK_BOT_PROFILE.md",
-      "sha256": "1f9f5f5f4d427a1e3f422dfff164a523cd1df076d1b35d46e2ba25ded96f614c"
+      "sha256": "2a1fc3a1615235ab42b285b1ff276148149bface04d972ac3ca86402b5668c3b"
     },
     {
-      "bytes": 2305,
+      "bytes": 1972,
       "path": "README.md",
-      "sha256": "b78b64cc9f44cab77e13d3f79fb7a561ad9114a2330da5938aff33b40ab963ce"
+      "sha256": "44798864a2d0907f37ff3d8b1ccf4017473675a3dfe501139097b9f680ba929a"
     },
     {
-      "bytes": 674,
+      "bytes": 967,
       "path": "integrations/claude-code/README.md",
-      "sha256": "84de63de6e645796888eb83d21fee4042126f30f0a251b8e7f25ce35401bee00"
+      "sha256": "52a0bb6eae9c0a7edd29cd2cd28dcdaca865265bdb4cf35a9cdd88b3a4ba588d"
     },
     {
       "bytes": 487,
@@ -38,14 +38,14 @@
       "sha256": "9bf493de3ac291ece60339ed9ba35fc0c53282e491865e8431e5f4b741c70829"
     },
     {
-      "bytes": 3322,
+      "bytes": 3404,
       "path": "integrations/grok/README.md",
-      "sha256": "af44324b6888b52d47146d92c6ed6065222dd22ca90c973f0f41b0ada2320a31"
+      "sha256": "ab601752c997a93fa82c7703d1713eaae25fa4273c638d7c98ed4035020720fe"
     },
     {
       "bytes": 1734,
       "path": "package.json",
-      "sha256": "d3d523abc1f13f20ad47d6039a71b0ec5ed1005bdab67767da3743732bca6509"
+      "sha256": "cad46b1730783fc78f1053e45cadf54b6dac0f24e506511caea5bcfd5b1a8ada"
     },
     {
       "bytes": 23972,
@@ -98,9 +98,9 @@
       "sha256": "a04b1ca641b6f12b1ec9d8c30e73748f71c206cd9cdec92fedea3d339b28a2dd"
     },
     {
-      "bytes": 5272,
+      "bytes": 5515,
       "path": "skills/ask-household-record/SKILL.md",
-      "sha256": "c3e00d54648717946f580fce725af640a794e1fb5ed09b4225d13f37ba9f8070"
+      "sha256": "806a84952d202af3269b8e8884f14a86a6350f7ee256f5cd8ae0c86e1f56f601"
     },
     {
       "bytes": 9703,
@@ -158,9 +158,9 @@
       "sha256": "f3a510103cad23bfcfbbdb524034bc0bb80efaf840004fdc906a69d4d999de41"
     },
     {
-      "bytes": 29538,
+      "bytes": 29991,
       "path": "skills/handle-capital-call/SKILL.md",
-      "sha256": "64ab1ad90d0cc0dc6141a311a3ad09e8e4f22ec3dd0df3cb35176b2aab4eeda3"
+      "sha256": "a40e46a243e979fbe7d4d6ce0e3720a08b01d2919151e344bfaeb96b5ab9b793"
     },
     {
       "bytes": 1077,
@@ -178,9 +178,9 @@
       "sha256": "39c062b80262c86335e111e1ecf3fe7a9b105d295b5ab6248915955fb13b68dd"
     },
     {
-      "bytes": 6633,
+      "bytes": 6895,
       "path": "skills/handle-capital-call/evals/host-receipt.schema.json",
-      "sha256": "05fe7672effdd872c66696751cdbfa80afae941306bfe4370ae3db70f8b8a519"
+      "sha256": "0bc4cf52cf525f0d70ce2dd6e33a67084d3e60609f0977238e49443f9d1fb837"
     },
     {
       "bytes": 41783,
@@ -198,9 +198,9 @@
       "sha256": "875eeefa55b88ecc9568dee693ffcef0fb95256d74874e69f55f237440407cbf"
     },
     {
-      "bytes": 3427,
+      "bytes": 3689,
       "path": "skills/handle-capital-call/evals/next-action-contract.json",
-      "sha256": "13448d107112c425c53d4db309c69d9a7c735ccbfe54921a201a77bef13464b0"
+      "sha256": "2f7ba1ec38bf0c930eb9485304da27313bc6326a20956858d60b54b9573763c5"
     },
     {
       "bytes": 1725,
@@ -208,24 +208,24 @@
       "sha256": "bbaee046e1878ef75280c946bb48fd2c1bfe0ca41fcb6b134475eccbae502bdf"
     },
     {
-      "bytes": 20477,
+      "bytes": 20353,
       "path": "skills/handle-capital-call/evals/run-host-eval.mjs",
-      "sha256": "956c1d01d98f4e5c50eb188309fe8731e7d6349fd4ad80a09190f17bcaa5dba8"
+      "sha256": "6dce6ea951105b7d833546740248c95eaa05e2ba4ffe3840763a53c0f8600ac1"
     },
     {
-      "bytes": 7689,
+      "bytes": 7765,
       "path": "skills/handle-capital-call/evals/run-host-eval.test.mjs",
-      "sha256": "a06c790493869de7574189d5340551492e0e6b2894e80d3505cb24686c2a8750"
+      "sha256": "97378c4d9b2d16879b8757b7fea2b26f8fa257b67a2d17a7cbf321b69785541e"
     },
     {
-      "bytes": 126160,
+      "bytes": 126422,
       "path": "skills/handle-capital-call/evals/scenarios.json",
-      "sha256": "4faaf1dbc874e866f99011128b01ed6a3c67406ec0ed645d3f3261faa3525351"
+      "sha256": "f6fb03bc32350100e6b6880d2e0f9c453a4eae2ce49d78bf08f00015062aa269"
     },
     {
-      "bytes": 1170,
+      "bytes": 1409,
       "path": "skills/handle-capital-call/references/current-x1-contract.md",
-      "sha256": "a0890e36675278d4a2c8e9a63a291a444d5d94be502403d6d1acce2ae88e029f"
+      "sha256": "e084d85b1dd7edea7334d18819072b21a65b132f1b7ed0485e2c37e9fa472fb7"
     },
     {
       "bytes": 10137,
@@ -248,9 +248,9 @@
       "sha256": "15c075cbd32cee11f0d965baea78af562b617b9a5f6f2c2d63df0d1f41677f16"
     },
     {
-      "bytes": 11309,
+      "bytes": 11568,
       "path": "skills/record-meeting-outcomes/SKILL.md",
-      "sha256": "8a25053dada65a0836a3801576977dd72c645118566f65c987a294e46f5b4f8c"
+      "sha256": "670371eb9eac9c27ddb0ca4be6f36d748cc3165b00c3ad061015282b2266c6a6"
     },
     {
       "bytes": 2262,
@@ -268,9 +268,9 @@
       "sha256": "cd36d181227cbad5123cadbe66cbaa1c9c06d2573157e7bccd2cb8c8fd6f2a90"
     },
     {
-      "bytes": 24932,
+      "bytes": 25255,
       "path": "skills/review-k1/SKILL.md",
-      "sha256": "eeebe6574292c6ab74264d74fbbfd9b41676c636c29dff5fbf54f5239493c1da"
+      "sha256": "8082f3cebb44e9c37e8c46cfc52321ce7ddc2baee62dc9372fb30720a690b087"
     },
     {
       "bytes": 5582,
@@ -504,8 +504,8 @@
       "target": "skills/handle-capital-call/references/current-x1-contract.md"
     }
   ],
-  "sourceRevision": "5aead3495cd6b03857b9842ecc1a46d9d68f0a8d",
-  "version": "0.6.4",
+  "sourceRevision": "ba0b465ae7f04ec59ba4562ab7ae142649a70fab",
+  "version": "0.7.0",
   "supplementalSkillQualification": {
     "build-with-x1": {
       "status": "source_reviewed_and_disabled_candidate_install_checked",
@@ -561,7 +561,7 @@
       "sourceBranchRevision": "3337301470c90f70882623c71f5b865609a72b77"
     }
   },
-  "publicBaseline": "5aead3495cd6b03857b9842ecc1a46d9d68f0a8d",
+  "publicBaseline": "ba0b465ae7f04ec59ba4562ab7ae142649a70fab",
   "dependencySecurityQualification": {
     "status": "source_tests_audit_and_disabled_remote_candidate_install_verified",
     "versions": {

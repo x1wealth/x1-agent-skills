@@ -1,25 +1,10 @@
 # X1 Agent Skills plugin
 
-This plugin packages six skills for Codex, Claude Code, and Grok:
-`ask-household-record`, `handle-capital-call`, `prepare-meeting`,
-`record-meeting-outcomes`, `review-k1`, and `build-with-x1`. It
-connects to X1's existing remote MCP service. It does not bundle a server,
-credentials, X1 server implementation, or household data.
+This folder packages six skills for Codex and Grok. The [Claude listing](https://github.com/x1wealth/x1-agent-skills/tree/main/plugins/x1-family-office) has its own folder. Each uses X1's remote MCP service. No server, account credentials or household data ship with the skills.
 
-Every workflow reviews, drafts, and coordinates. None moves money, verifies
-settlement, sends to an outside recipient, or treats a proposal as a completed
-action. `ask-household-record` answers from the person's own documents with
-the page behind each answer and adds documents only after the person approves
-them in X1. `prepare-meeting` is read only. `review-k1` reads the tax year's K-1s against
-the household record and drafts a CPA handoff; it files a K-1 under an entity
-or commits a request only after the person approves it in X1. `record-meeting-outcomes` drafts every
-proposal first, shows one exact batch for approval before any write, and then
-follows the write authority X1 reports for the connection: a first-party
-confirmation receipt where X1 requires one, or a direct call under the
-connector's beta posture where X1 reports none is enforced. A confirmed
-document request notifies the record's own member through X1, and the batch
-says so before approval. Start with the repository README for installation and
-each skill's `SKILL.md` for the exact operating contract.
+`ask-household-record` answers from your documents with page citations. `handle-capital-call` tracks a notice and the next person responsible. `prepare-meeting` reads the record for a meeting brief. `review-k1` checks K-1s and drafts questions for your CPA. `record-meeting-outcomes` shows proposed changes together for review. Confirming a document request can notify the member through X1. Each change depends on your access and approval. A proposal alone proves no change.
+
+Agents cannot send money from chat or verify settlement. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. X1 never trades or gives licensed tax, legal or investment advice.
 
 `build-with-x1` helps you customize an in-host view or extend an existing project.
 Its property, bookkeeping and insurance recipes preserve your chosen workspace;

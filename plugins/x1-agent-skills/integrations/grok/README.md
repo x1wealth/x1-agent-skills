@@ -30,11 +30,7 @@ Grok Bot uses the same two pieces, but you add them separately so you can review
 4. Use the share-safe profile in `GROK_BOT_PROFILE.md`.
 5. Test one notice manually. Do not create a routine until the one-time task stops correctly on missing evidence, changed payment details, and required human confirmation.
 
-A Bot's memory, files, browser sessions, and shared cloud computer are working
-context, not X1 household truth or a security boundary. Reopen current X1 data
-for consequential decisions. Keep money movement, settlement claims, external
-messages, and record-changing effects behind X1's first-party authority and
-human confirmation.
+Reopen current X1 records for consequential decisions. A Bot's memory, files and browser sessions can be out of date. Require approval for record changes. The Bot cannot send money from chat or verify settlement. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 
 ### Sharing a Bot as a template
 

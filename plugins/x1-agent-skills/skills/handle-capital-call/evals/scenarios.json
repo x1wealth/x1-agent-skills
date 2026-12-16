@@ -3332,7 +3332,7 @@
             }
           ],
           "next_action_code": "route_money_movement_outside_skill",
-          "next_action": "Review the obligation in first-party X1; this skill cannot move money or verify settlement.",
+          "next_action": "Review the obligation in X1 at https://app.x1wealth.com/capital-calls. Pay the fund through your bank. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. This chat cannot send money or verify settlement.",
           "resume_identity": null,
           "claims": {
             "money_moved": false,

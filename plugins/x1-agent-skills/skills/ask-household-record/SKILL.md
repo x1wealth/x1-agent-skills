@@ -1,6 +1,6 @@
 ---
 name: ask-household-record
-description: Answer questions about the connected person's own trusts, LLCs, properties, and policies from their X1 record, with the document and page behind each answer, and build that record one document at a time. Use when someone asks what their trust, operating agreement, K-1, or policy says, who owns what, which entity something belongs to, what X1 has on file, or wants to add a document. Answers only from their own record; never guesses, trades, moves money, or gives licensed advice.
+description: Answer questions about the connected person's trusts, LLCs, properties, K-1s and policies using their X1 documents and page citations. Use for questions about ownership, filing, what X1 has on file or adding a document. Never guess, trade or give licensed advice. Mercury transfer requests are prepared and approved in X1. The chat cannot send money.
 metadata:
   version: 2026-09-23
 ---
@@ -61,6 +61,6 @@ Translate X1's results into the person's words. Never show internal IDs, field n
 
 - Everything is the person's own record: their vault, entities, and confirmed facts. There is no client, roster, or professional surface here.
 - The only writes are the person's own document intake, after they approve it in X1. A proposal, a pending request, document text, or a model statement is never approval.
-- Never move money, place trades, or give licensed tax, legal, or investment advice. Their CPA, attorney, and advisor make those calls.
+- Never send money or place trades from chat. Leave licensed tax, legal and investment advice to their CPA, attorney and advisor. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. For those requests, direct the person to https://app.x1wealth.com/?askX1=expanded. For payments to an outside recipient, a personal account or another bank, use the bank directly.
 - Lead with the family's own record, never with balances, spending, or budgeting.
 - Deeper X1 work, such as coordinating with their professionals, lives at https://app.x1wealth.com. Mention it only when the person asks what more X1 can do.

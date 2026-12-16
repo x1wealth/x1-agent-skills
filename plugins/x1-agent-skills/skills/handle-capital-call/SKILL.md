@@ -1,6 +1,6 @@
 ---
 name: handle-capital-call
-description: Triage, hold, resume, and prepare governed closeout for a capital-call notice through X1 MCP. Use when a user received, uploaded, needs to fund, is waiting on, or wants to revisit a capital call; never use it to move money or invent an X1 event record.
+description: Review a capital call or drawdown notice in X1, check due dates and what changed in the notice, read coordination with an advisor and resume a private investment task later. Use when a user received, uploaded, needs to fund, is waiting on, or wants to revisit a capital call. Skip standalone payments and transfer requests. This skill never sends money or invents an X1 event record.
 metadata:
   version: 2026-09-04
 ---
@@ -233,10 +233,7 @@ and X1 proof anchors. Cite the X1 result for each field used.
   household obligation. The accountable household principal governs the
   obligation closeout; the authorized thread participant governs coordination
   closeout within its own contract.
-- Never claim X1 moved money, initiated a wire, placed a trade, contacted a
-  professional, or independently verified funding unless an authorized X1
-  result explicitly proves that exact action. This skill never authorizes money
-  movement.
+- Never send money, initiate a wire or trade from chat. X1 never trades. Never claim X1 moved money, initiated a wire, placed a trade, contacted a professional or verified funding unless an authorized X1 tool result explicitly proves that exact action. A transfer request alone does not prove payment.
 
 ### 7. Reuse a closed result
 
@@ -329,7 +326,7 @@ checked-in display; they must not generate action prose.
 | `review_unsupported_currency_in_x1` | Review the unsupported currency and notice in first-party X1. |
 | `resolve_access_in_x1` | Resolve access or household scope in first-party X1. |
 | `resolve_conflict_in_x1` | Resolve the contradictory closeout state in first-party X1. |
-| `route_money_movement_outside_skill` | Review the obligation in first-party X1; this skill cannot move money or verify settlement. |
+| `route_money_movement_outside_skill` | Review the obligation in X1 at https://app.x1wealth.com/capital-calls. Pay the fund through your bank. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. This chat cannot send money or verify settlement. |
 | `reuse_household_reported_result` | Reuse this household-reported result as prior X1 context. Do not claim settlement was verified. |
 | `upload_notice_in_x1` | Upload the notice in first-party X1. |
 | `use_context_without_reuse_claim` | Use the returned records as context; do not claim trace-correlated reuse. |

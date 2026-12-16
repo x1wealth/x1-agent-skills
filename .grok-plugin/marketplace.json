@@ -2,12 +2,12 @@
   "description": "Official X1 Wealth agent skills",
   "name": "x1-wealth",
   "owner": {
-    "name": "X1 Wealth"
+    "name": "X1 Wealth Technologies, Inc."
   },
   "plugins": [
     {
       "category": "finance",
-      "description": "Review and coordinate capital-call notices through X1 without moving money.",
+      "description": "Review and coordinate capital-call notices through X1. The agent never sends money.",
       "homepage": "https://github.com/x1wealth/x1-agent-skills",
       "keywords": [
         "x1",

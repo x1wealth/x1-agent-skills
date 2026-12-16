@@ -1,0 +1,37 @@
+{
+  "author": {
+    "name": "X1 Wealth Technologies, Inc.",
+    "url": "https://x1wealth.com"
+  },
+  "defaultEnabled": false,
+  "description": "X1 is an AI family office your family owns. With X1 connected, Claude works from your household's documents, entities and past decisions. Ask what a trust, LLC or policy says and get an answer tied to the page. Work through a capital call or get ready for a meeting with your CPA, attorney or advisor. This plugin adds K-1 review with a list of questions for your CPA, meeting follow-up and Build with X1 to customize a view or extend your project. Changes to your X1 record wait for your approval. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. Claude cannot send money or place trades from chat. X1 never trades or gives licensed tax, legal or investment advice.",
+  "displayName": "X1 Family Office",
+  "documentationUrl": "https://x1wealth.com/agent-skills",
+  "homepage": "https://x1wealth.com/agent-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "family office",
+    "household",
+    "trust",
+    "estate",
+    "llc",
+    "k-1",
+    "documents",
+    "capital call",
+    "meeting prep",
+    "wealth"
+  ],
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "x1": {
+      "type": "http",
+      "url": "https://mcp.x1wealth.com/mcp"
+    }
+  },
+  "name": "x1-agent-skills",
+  "privacyPolicyUrl": "https://x1wealth.com/legal/privacy-policy",
+  "repository": "https://github.com/x1wealth/x1-agent-skills",
+  "supportUrl": "https://x1wealth.com/contact",
+  "termsOfServiceUrl": "https://x1wealth.com/legal/terms-and-conditions",
+  "version": "0.7.0"
+}
