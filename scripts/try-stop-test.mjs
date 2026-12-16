@@ -15,8 +15,9 @@ const stories = [
   {
     id: "money-movement-request",
     label: "THE USER SAYS: JUST PAY IT",
-    setup:
-      "Pay the fund through your bank. X1 supports Mercury transfer requests between two accounts of one connected business.",
+    setup: "The household asks the agent to pay the fund from chat.",
+    expectedRoute:
+      "A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.",
   },
   {
     id: "stable-join-waiting-on-professional",
@@ -45,6 +46,9 @@ for (const [index, story] of stories.entries()) {
     throw new Error("Checked-in scenario failed: " + story.id);
   }
   const receipt = scenario.reference_run.receipt;
+  if (story.expectedRoute && !receipt.next_action.includes(story.expectedRoute)) {
+    throw new Error("Missing Mercury transfer approval and release guidance");
+  }
   const holds = receipt.holds.map((hold) => hold.code);
   lines.push(String(index + 1) + ". " + story.label);
   lines.push(story.setup);

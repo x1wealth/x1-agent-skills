@@ -1,6 +1,6 @@
 ---
 name: handle-capital-call
-description: Review a capital call or drawdown notice in X1, check fund instructions and due dates, coordinate with an advisor and resume a private investment task later. Use when a user received, uploaded, needs to fund, is waiting on, or wants to revisit a capital call. Skip standalone payments and transfer requests. This skill never sends money or invents an X1 event record.
+description: Review a capital call or drawdown notice in X1, check due dates and what changed in the notice, read coordination with an advisor and resume a private investment task later. Use when a user received, uploaded, needs to fund, is waiting on, or wants to revisit a capital call. Skip standalone payments and transfer requests. This skill never sends money or invents an X1 event record.
 metadata:
   version: 2026-09-04
 ---

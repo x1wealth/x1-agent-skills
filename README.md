@@ -308,7 +308,7 @@ clone.
 
 ## Verify the exact checkout
 
-The qualification receipt covers the signed `v0.4.0` archive. This checkout updates the publisher and retains the 0.4.0 file inventory and hashes. The release verifier reports differences until a new release is built and signed.
+The qualification receipt covers the signed `v0.4.0` archive. Its manifest keeps the publisher name signed at release, Lever Wealth LLC. Starting with `0.7.0`, the publisher is X1 Wealth Technologies, Inc. The verifier reports differences between this checkout and the signed archive.
 
 To verify `v0.4.0`, download the archive, receipt and its `.sig` from that release. Run the following commands inside the extracted archive using its original manifest and verifier.
 

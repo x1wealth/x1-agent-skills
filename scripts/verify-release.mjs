@@ -489,8 +489,11 @@ for (const [label, metadata] of [
 if (manifest.license !== "Apache-2.0") {
   errors.push("public release must use Apache-2.0");
 }
-if (manifest.publisher !== "X1 Wealth Technologies, Inc.") {
-  errors.push("public release publisher must be X1 Wealth Technologies, Inc.");
+const currentPublisher = "X1 Wealth Technologies, Inc.";
+const releasePublisher =
+  manifest.version === "0.4.0" ? "Lever Wealth LLC" : currentPublisher;
+if (manifest.publisher !== releasePublisher) {
+  errors.push(`public release publisher must be ${releasePublisher}`);
 }
 
 const requiredPaths = [
@@ -587,8 +590,8 @@ for (const folder of ["x1-agent-skills", "x1-family-office"]) {
   if (plugin.mcpServers?.x1?.url !== "https://mcp.x1wealth.com/mcp") {
     errors.push(`${folder} must use the exact public X1 MCP endpoint`);
   }
-  if (plugin.author?.name !== manifest.publisher) {
-    errors.push(`${folder} author must match the release publisher`);
+  if (plugin.author?.name !== currentPublisher) {
+    errors.push(`${folder} author must be ${currentPublisher}`);
   }
 }
 
