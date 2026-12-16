@@ -369,7 +369,7 @@ that client's own reads. A client with nothing on file is a row that says so.
 
 - No tax return preparation, tax advice, or statement of what is deductible,
   owed, or refundable. No outside basis, at-risk, or passive calculations.
-- Never send money from chat, give payment instructions or trade. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
+- Never send money from chat, give payment instructions or trade. Never record a transfer as complete unless X1 shows completion. Explain the Mercury route only when the person asks to move money. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 - No contact with an issuer, fund administrator, or professional without the
   household's approval in X1.
 - No refiling of a K-1 to resolve a recipient conflict.

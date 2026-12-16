@@ -304,6 +304,7 @@ const forbiddenBasenames = new Set([
   "LICENSE_DECISION.md",
 ]);
 const allowedPublicHosts = new Set([
+  "app.x1wealth.com",
   "eve.dev",
   "github.com",
   "json-schema.org",
@@ -488,8 +489,8 @@ for (const [label, metadata] of [
 if (manifest.license !== "Apache-2.0") {
   errors.push("public release must use Apache-2.0");
 }
-if (manifest.publisher !== "Lever Wealth LLC") {
-  errors.push("public release publisher must be Lever Wealth LLC");
+if (manifest.publisher !== "X1 Wealth Technologies, Inc.") {
+  errors.push("public release publisher must be X1 Wealth Technologies, Inc.");
 }
 
 const requiredPaths = [
@@ -561,17 +562,34 @@ if (
   errors.push("Codex defaultPrompt must contain one to three short prompts");
 }
 
-const claudeManifest = JSON.parse(
-  readFileSync(
-    resolve(root, "plugins/x1-agent-skills/.claude-plugin/plugin.json"),
-    "utf8"
-  )
+const claudeMarketplace = JSON.parse(
+  readFileSync(resolve(root, ".claude-plugin/marketplace.json"), "utf8")
 );
-if (claudeManifest.defaultEnabled !== false) {
-  errors.push("Claude external-service plugin must default to disabled");
+const claudePlugin = claudeMarketplace.plugins?.find(
+  (plugin) => plugin.name === "x1-agent-skills"
+);
+if (
+  claudeMarketplace.name !== "x1-wealth" ||
+  claudePlugin?.source !== "./plugins/x1-family-office"
+) {
+  errors.push("Claude marketplace must bind the X1 Family Office folder");
 }
-if (claudeManifest.mcpServers?.x1?.url !== "https://mcp.x1wealth.com/mcp") {
-  errors.push("Claude manifest must use the exact public X1 MCP endpoint");
+for (const folder of ["x1-agent-skills", "x1-family-office"]) {
+  const plugin = JSON.parse(
+    readFileSync(
+      resolve(root, "plugins", folder, ".claude-plugin/plugin.json"),
+      "utf8"
+    )
+  );
+  if (plugin.defaultEnabled !== false) {
+    errors.push(`${folder} external-service plugin must default to disabled`);
+  }
+  if (plugin.mcpServers?.x1?.url !== "https://mcp.x1wealth.com/mcp") {
+    errors.push(`${folder} must use the exact public X1 MCP endpoint`);
+  }
+  if (plugin.author?.name !== manifest.publisher) {
+    errors.push(`${folder} author must match the release publisher`);
+  }
 }
 
 const grokMarketplace = JSON.parse(
@@ -623,10 +641,13 @@ const skill = readFileSync(
   resolve(root, "plugins/x1-agent-skills/skills/handle-capital-call/SKILL.md"),
   "utf8"
 );
+const frontMatter = skill.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/u)?.[1];
+const description = frontMatter?.match(/^description: (.+)$/mu)?.[1] ?? "";
 if (
-  !(
-    skill.includes("Use when a user received, uploaded, needs to fund") &&
-    skill.includes("never use it to move money")
+  !description.includes("Use when a user received, uploaded, needs to fund") ||
+  !description.includes("Skip standalone payments and transfer requests.") ||
+  !description.includes(
+    "This skill never sends money or invents an X1 event record."
   )
 ) {
   errors.push(

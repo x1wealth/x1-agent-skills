@@ -1,6 +1,6 @@
 ---
 name: handle-capital-call
-description: Triage, hold, resume, and prepare governed closeout for a capital-call notice through X1 MCP. Use when a user received, uploaded, needs to fund, is waiting on, or wants to revisit a capital call. This skill never sends money or invents an X1 event record. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
+description: Review a capital call or drawdown notice in X1, check fund instructions and due dates, coordinate with an advisor and resume a private investment task later. Use when a user received, uploaded, needs to fund, is waiting on, or wants to revisit a capital call. Skip standalone payments and transfer requests. This skill never sends money or invents an X1 event record.
 metadata:
   version: 2026-09-04
 ---
@@ -233,7 +233,7 @@ and X1 proof anchors. Cite the X1 result for each field used.
   household obligation. The accountable household principal governs the
   obligation closeout; the authorized thread participant governs coordination
   closeout within its own contract.
-- Never send money, initiate a wire or trade from chat. X1 never trades. A transfer request is not proof of payment. Report contact with a professional or verified funding only if an authorized X1 result explicitly proves it.
+- Never send money, initiate a wire or trade from chat. X1 never trades. Never claim X1 moved money, initiated a wire, placed a trade, contacted a professional or verified funding unless an authorized X1 tool result explicitly proves that exact action. A transfer request alone does not prove payment.
 
 ### 7. Reuse a closed result
 

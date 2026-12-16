@@ -308,15 +308,9 @@ clone.
 
 ## Verify the exact checkout
 
-The qualification receipt describes one exact artifact: the signed `v0.4.0`
-release. `main` moves on between releases, and `release-manifest.json` is not
-regenerated until the next release is built and signed, so on a checkout of
-`main` the verifier reports which files differ from the last release and that
-they are unqualified until then. That is the expected state of a development
-branch, not a defect. To check the release itself, verify the release archive.
+The qualification receipt covers the signed `v0.4.0` archive. This checkout updates the publisher and retains the 0.4.0 file inventory and hashes. The release verifier reports differences until a new release is built and signed.
 
-Download the qualification receipt and its `.sig` file from release `v0.4.0`,
-then run:
+To verify `v0.4.0`, download the archive, receipt and its `.sig` from that release. Run the following commands inside the extracted archive using its original manifest and verifier.
 
 ```bash
 node scripts/verify-release.mjs --qualification-receipt /absolute/path/to/x1-agent-skills-v0.4.0-qualification.json

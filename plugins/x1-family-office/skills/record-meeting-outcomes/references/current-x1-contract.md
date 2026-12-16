@@ -1,6 +1,6 @@
 # Current X1 contract for record-meeting-outcomes
 
-Call `get_user_capabilities` with `detail: "full"` to inspect the complete authority fields, then with the exact `toolName` before a write. The default summary omits tool contracts.
+Start with `get_user_capabilities` using the default summary. Before each write, call it again with `toolName` set to the exact tool. Check its execution and authority contracts and any target restrictions. The summary alone never authorizes a change.
 
 ## Surfaces
 
@@ -31,7 +31,7 @@ specialists by contract.
 | `mcp.currentSurface.writes.canRequestMissingDocumentViaConfirmation` | `draft_document_request` and `confirm_document_request` are both mounted |
 | `mcp.currentSurface.coordination.canStartThread` | `start_coordination_thread` is mounted; false on external connectors by policy |
 | `mcp.currentSurface.memberArtifactSavePolicy.available` | `save_member_artifact` is authorized for this caller |
-| `mcp.mutationSafety.availableWriteTools[]` | Match the exact tool's `name`. Read its `authorityPosture.availability` and `authorityPosture.receiptEnforcement` together. |
+| `mcp.mutationSafety.availableWriteTools[]` | In the response for that `toolName`, match the exact tool's `name`. Read its `authorityPosture.availability` and `authorityPosture.receiptEnforcement` together. |
 
 | Availability | Receipt enforcement | Handling |
 |---|---|---|
@@ -40,7 +40,7 @@ specialists by contract.
 | `approved_result_release` | `consumed_receipt_result_and_live_authority_rechecked` | Releases an existing result only. |
 | `beta_unrestricted` | `not_enforced` | Execute only the exact row the person explicitly approved. |
 
-Where an action request is required and supported, use `request_human_confirmation` with `toolName`, `arguments` and `idempotencyKey`. Show the review link for `status: "pending_review"`. Check `get_my_action_requests` with the returned `requestId` and `projection: "disposition_v1"`. Wait while `effectiveDisposition` is `pending`. Never replay a consumed request.
+Where an action request is required and supported, use `request_human_confirmation` with `toolName`, `arguments` and `idempotencyKey`. Show the review link for `status: "pending_review"`. Check `get_my_action_requests` with the returned `requestId` and `projection: "disposition_v1"`. If `effectiveDisposition` is `pending`, report it as pending and stop. Never replay a consumed request.
 
 ## Argument shapes, from the registered schemas
 

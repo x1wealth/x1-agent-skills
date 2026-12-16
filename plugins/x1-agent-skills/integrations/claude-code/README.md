@@ -1,6 +1,8 @@
-# Claude Code integration
+# X1 Family Office for Claude Code
 
-Add and install the public marketplace from inside Claude Code:
+The Claude marketplace installs `x1-agent-skills@x1-wealth` from `plugins/x1-family-office`. It adds three skills for K-1 review (`review-k1`), meeting follow-up (`record-meeting-outcomes`) and custom financial views (`build-with-x1`). Codex and Grok use the separate six-skill package in `plugins/x1-agent-skills`.
+
+In Claude Code 2.1.154 or later, add the marketplace and install the plugin.
 
 ```text
 /plugin marketplace add x1wealth/x1-agent-skills
@@ -8,11 +10,6 @@ Add and install the public marketplace from inside Claude Code:
 /reload-plugins
 ```
 
-The included remote X1 MCP connection uses
-`https://mcp.x1wealth.com/mcp` and is disabled by default. Review the plugin,
-enable it when ready, and complete X1 sign-in through the host. X1 decides which
-tools are available to the signed-in user.
+The plugin starts disabled. Review and enable it, run `/reload-plugins`, then select X1 in `/mcp` to sign in. Your account determines which records and tools you can use. The connector supplies `ask-household-record`, `handle-capital-call` and `prepare-meeting` where available.
 
-Claude Code 2.1.154 or later is required because earlier versions can ignore
-`defaultEnabled: false` for an external-service plugin. Exact public-release
-qualification is recorded separately in `compatibility.json`.
+See `compatibility.json` at the repository root for the local installation checks and the separate qualification of the signed release.

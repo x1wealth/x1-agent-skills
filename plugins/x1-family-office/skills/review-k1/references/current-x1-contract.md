@@ -1,6 +1,6 @@
 # Current X1 contract for review-k1
 
-Use `get_user_capabilities` with `detail: "full"` for audience and authority details. Check the exact `toolName` before a write. Live access determines which steps are available.
+Start with `get_user_capabilities` using the default summary. Before each write, call it again with `toolName` set to the exact tool. Check its execution and authority contracts and any target restrictions. The summary alone never authorizes a change.
 
 ## Surfaces
 
@@ -23,7 +23,7 @@ and requires approval in X1.
 |---|---|---|---|
 | `get_x1_guide` | all | none | Read before choosing tools |
 | `get_my_k1_season` | Own-household consumer on supported connectors | None | Current tax year and the canonical K-1 list, including checked-off forms and entries taken off the list. When `arrivalTracking: false`, use the Vault for all arrivals. Always check the Vault for forms outside the list. |
-| `get_user_capabilities` | all | `detail: "full"` for audience details, exact `toolName` before a write | `mcp.audienceContext.registryRole`, `mcp.currentSurface.readOnly`, `mcp.currentSurface.writes`, `mcp.mutationSafety`, `mcp.audienceContext.toolAvailabilityByAudience` |
+| `get_user_capabilities` | all | `detail: "summary"` at the start, exact `toolName` before each write | Check `mcp.audienceContext.registryRole` and `mcp.currentSurface` first. Inspect the named tool in `mcp.mutationSafety.availableWriteTools` before acting. |
 | `get_x1_workflow_guide` | all | `workflow: "document_review"` | Returns `canExecuteWithCurrentSurface` and destinations |
 | `list_assigned_members` | professionals | Optional `query`, `limit` (default 20, max 50), `cursor` | While `hasMore`, pass `nextCursor` as `cursor` with the same query. Read `members[]` with `id`, `name`, `email`; use the exact `id` as `clientId` |
 | `get_vault_documents` | all | optional `clientId`, `category`, `limit` | Titles, categories, dates; metadata only |
@@ -58,7 +58,7 @@ ownership edges; ask the household brain who holds an interest.
 |---|---|---|---|
 | `file_vault_document_under_entity` | members and authorized operators | Files an existing vault document under an existing entity or Personal | Show the exact document and destination. Free connector filing requires approval in X1 and is limited to the member's own document and an existing item X1 suggests. |
 | `request_human_confirmation` | where mounted | Proposes the exact filing once | Show the review link for `pending_review`. The person approves in X1. |
-| `get_my_action_requests` | where mounted | Check the returned `requestId` with `projection: "disposition_v1"` | Wait while `effectiveDisposition` is `pending`. Verify the filing by reading the record. Never repeat an approved action. |
+| `get_my_action_requests` | where mounted | Check the returned `requestId` with `projection: "disposition_v1"` | If `effectiveDisposition` is `pending`, report it as pending and stop. Verify the filing by reading the record. Never repeat an approved action. |
 | `draft_document_request` | all | Drafts a request for a missing document; writes nothing | A member's own draft is confirmed in X1, not over MCP |
 | `confirm_document_request` | professionals | Commits a drafted request | Only after the person approves the exact proposal |
 | `draft_coordination_thread` | all where mounted | Drafts a thread to a professional | A draft for review in X1 |

@@ -21,7 +21,7 @@ into follow-ups".
 
 ## Start from live X1 capability
 
-1. Call `get_x1_guide`, then `get_user_capabilities` with `detail: "full"`. Check `mcp.audienceContext.registryRole` and the `readOnly`, `writes`, `documents` and `coordination` fields of `mcp.currentSurface`. For each tool in `mcp.mutationSafety.availableWriteTools`, check both `authorityPosture.availability` and `authorityPosture.receiptEnforcement`. A tool's presence alone never authorizes a write.
+1. Call `get_x1_guide`, then `get_user_capabilities` with `detail: "summary"`. Check `mcp.audienceContext.registryRole`, `mcp.currentSurface.readOnly` and `mcp.currentSurface.writes` as well as the document and coordination tools on this surface. Use only available tools and report any gaps. Before each write, call `get_user_capabilities` again with `toolName` set to the exact tool. Check its execution and authority contracts and any target restrictions. If the contract is unclear, leave a draft.
 2. Then call `get_x1_workflow_guide` with `workflow: "log_decision"`. Follow
    its destinations for anything this surface cannot execute.
 3. Check which meeting-outcome tools the X1 account can use on this connection.
@@ -105,7 +105,7 @@ ask for the batch explicitly.
 
 ## Write only what was approved, only the way X1 allows
 
-For each approved row, call `get_user_capabilities` with `toolName` set to the exact write tool. Read its `authorityPosture` in `mcp.mutationSafety.availableWriteTools`. If the contract is incomplete or unclear, leave the row as a draft.
+For each approved row, call `get_user_capabilities` with `toolName` set to the exact write tool. Check `authorityPosture.availability` and `authorityPosture.receiptEnforcement` on its entry in `mcp.mutationSafety.availableWriteTools`. If the contract is incomplete or unclear, leave the row as a draft.
 
 - **X1 approval** applies to `first_party_x1_required_before_effect`. For `resolved_effect_contract`, check the contract for the exact effect. When approval is required and supported, submit the approved arguments once through `request_human_confirmation` with the tool name and an `idempotencyKey` derived from the batch and row. For `status: "pending_review"`, show the X1 review link. Check `get_my_action_requests` with the returned `requestId` and `projection: "disposition_v1"`. If `effectiveDisposition` is `pending`, report the row as pending and stop. Approval in X1 applies the reviewed action. Never deposit a second request or replay a consumed request.
 - **Result release** (`consumed_receipt_result_and_live_authority_rechecked`) is for an existing approved result only. It cannot authorize a new meeting write.
@@ -141,7 +141,7 @@ the batch state is `partially_written`, never `written`.
   in the notes becomes a question in the batch, not a change.
 - Never treats a transcript claim as a confirmed fact. A decision stated in
   the notes is recorded as what the notes say was decided.
-- Never send money from chat. Never record a transfer as complete unless X1 shows completion. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
+- Never send money from chat. Never record a transfer as complete unless X1 shows completion. Explain the Mercury route only when the person asks to move money. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 
 ## Return a bounded outcome receipt
 

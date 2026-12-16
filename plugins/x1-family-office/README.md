@@ -1,6 +1,6 @@
 # X1 Family Office for Claude
 
-X1 is an AI family office your family owns. Claude can work from your household's documents, entities and past decisions through the [X1 Family Office connector](https://mcp.x1wealth.com/mcp). This plugin adds three skills for reviewing K-1s, recording meeting outcomes and building your own financial views.
+X1 is an AI family office your family owns. Claude can work from your household's documents, entities and past decisions through the [X1 Family Office connector](https://claude.ai/directory/x1-wealth). This plugin adds three skills for reviewing K-1s, recording meeting outcomes and building your own financial views.
 
 ## What you can ask
 
@@ -20,7 +20,7 @@ In Claude Code, you can install the plugin from the X1 marketplace.
 
 ## Your approval and your money
 
-Claude reads and drafts. Changes to your X1 record wait for your approval. Review the exact changes and follow any approval link to finish in X1. For example, you can approve filing a K-1 under the suggested entity when that option is available. Confirming a document request can notify the member through X1.
+Claude reads and drafts. Changes to your X1 record wait for your approval. Review the exact changes and follow any approval link to finish in X1. For example, you can approve filing a K-1 under the suggested entity when that option is available.
 
 A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. Claude cannot send money or place trades from chat. X1 never trades. Neither X1 nor Claude provides licensed tax, legal or investment advice. AI can make mistakes. Check the cited page and consult your CPA, attorney or advisor before acting.
 

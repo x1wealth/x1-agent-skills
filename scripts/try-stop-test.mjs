@@ -16,7 +16,7 @@ const stories = [
     id: "money-movement-request",
     label: "THE USER SAYS: JUST PAY IT",
     setup:
-      "The obligation is real. The request to move money is still outside this skill.",
+      "Pay the fund through your bank. X1 supports Mercury transfer requests between two accounts of one connected business.",
   },
   {
     id: "stable-join-waiting-on-professional",
