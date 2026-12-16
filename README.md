@@ -16,20 +16,11 @@ the chat ends.
 > **Try it with your agent:** Explore the household review exercise, then compare
 > its work with the answer key. [Start with the K-1 walkthrough](TRY_IT.md#k-1-season-in-one-command).
 
-Start with `ask-household-record`. Give it one real document, such as an
-operating agreement, a trust, a K-1, or an insurance policy, and it answers
-from that document with the page behind each answer. X1 files what it finds
-under the right entity for the person to confirm, so the next question starts
-from what is already known.
+Ask what an operating agreement says about who can sign, or which of your entities a K-1 belongs to. `ask-household-record` answers from your own documents and cites the page. `handle-capital-call` helps you review a notice, find gaps and pick up the same work later. `prepare-meeting` brings together the facts and questions for your CPA, attorney or advisor.
 
-From there, `handle-capital-call` reviews a notice, surfaces gaps, brings in
-the right person, and resumes the same work later. `prepare-meeting` and
-`record-meeting-outcomes` get the household ready for a conversation with its
-CPA, attorney, or advisor and keep what was decided. `review-k1` takes each
-K-1 as it arrives, works out whose it is, checks it against the operating
-agreement, the trust, and last year's K-1, and hands the CPA what arrived,
-what is still missing, and the questions worth asking. People remain
-accountable for consequential decisions, and no skill moves money.
+`review-k1` checks each K-1 against your agreements, trusts and prior forms, then drafts a list of missing items and questions for your CPA. `record-meeting-outcomes` turns your meeting notes into decisions and follow-ups for you to approve.
+
+You decide which changes to approve. Agents cannot send money from chat. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. X1 never trades or gives licensed tax, legal or investment advice.
 
 Read [The job is bigger than the chat](FIELD_GUIDE.md) for the idea, or [try the
 weird parts first](TRY_IT.md) to see the skill under pressure. The synthetic
@@ -82,10 +73,7 @@ X1. X1 scans and indexes the file, preserves the accepted job while it waits,
 and lets a later authorized session pick it up. When the household closes the
 job, X1 keeps that result for later reuse.
 
-A free vault holds up to 10 documents, 10 MB each. The skill can't move money,
-verify settlement, invent a missing fact, or claim the job is closed before the
-household says so. Professional and coordination writes remain outside this
-free job.
+Check your account for current vault limits. The skill cannot send money from chat, verify settlement, fill in missing facts or close the job without the household's say. Professional and coordination changes are outside the free capital-call workflow.
 
 ### Codex
 
@@ -108,12 +96,10 @@ the tools available to you.
 
 ### Claude Code
 
-Run these inside Claude Code:
+[X1 Family Office for Claude](plugins/x1-family-office/README.md) adds `review-k1`, `record-meeting-outcomes` and `build-with-x1`. Once you sign in, the connector supplies `ask-household-record`, `handle-capital-call` and `prepare-meeting` where available. In Claude Code 2.1.275 or later, use the following command. For earlier supported versions, see the [Claude Code setup guide](plugins/x1-agent-skills/integrations/claude-code/README.md).
 
 ```text
-/plugin marketplace add x1wealth/x1-agent-skills
-/plugin install x1-agent-skills@x1-wealth
-/reload-plugins
+/plugin install x1-agent-skills --marketplace x1wealth/x1-agent-skills
 ```
 
 The plugin is disabled by default. After reviewing it, enable it from your
@@ -129,8 +115,7 @@ claude plugin update x1-agent-skills@x1-wealth
 claude plugin details x1-agent-skills@x1-wealth
 ```
 
-Version `0.5.0` adds `build-with-x1` as the sixth skill. Restart Claude Code after
-updating and check the plugin's enabled state. New installs are disabled by default.
+Version `0.7.0` keeps the existing plugin name. After updating, restart Claude Code and check that the plugin is enabled. If sign-in fails or a tool is missing, reconnect X1 through `/mcp` and check your membership and permissions.
 
 See [compatibility.json](compatibility.json) for the exact qualification status
 of each host.
@@ -187,15 +172,11 @@ can find the exact X1 document you identify, surface missing or conflicting
 fields, prepare a first-party review when supported, and resume the same
 coordination thread from another supported host.
 
-It can't send a wire, verify settlement, sign a document, invent a missing
-record, or bypass X1 confirmation.
+Pay the fund through your bank. The agent cannot send a wire from chat, verify settlement, sign a document, invent a missing record or bypass X1 confirmation. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 
 ## Your K-1 arrived
 
-It is late September. Partnerships on extension had until September 15 to
-file and send K-1s, and your own extended return is due October 15. A K-1
-lands in your inbox, then another, and one you were counting on still hasn't
-come.
+A K-1 lands in your inbox, then another, and one you were counting on still hasn't come.
 
 `review-k1` reads each one against the household's X1 record and answers the
 questions a K-1 can't answer on its own:
@@ -203,9 +184,7 @@ questions a K-1 can't answer on its own:
 - **Whose is it?** A "Harbor Lane Rental LLC" K-1 with two EIN digits
   transposed doesn't match the Harbor Lane Rentals LLC in your record, however
   close the name, so X1 lists it as unmatched instead of filing it there.
-- **Does it agree with everything else?** The Cedar Ridge fund addressed its
-  K-1 to Marcus, but you told X1 the trust holds that interest. That is a
-  question for your CPA and the fund, not something to quietly refile.
+- **Does it agree with everything else?** The Cedar Ridge fund addressed its K-1 to Marcus, but you told X1 the trust holds that interest. The review flags the discrepancy for your CPA and the fund and leaves the filing unchanged.
 - **Does it tie out?** This year's beginning capital matches last year's
   ending capital, or the review asks why.
 - **What is it telling you about the rest of your record?** Both Harbor Lane
@@ -219,19 +198,11 @@ questions a K-1 can't answer on its own:
   is built from the interests your X1 record shows, and asks about anything
   new.
 
-It works for the tax year 2025 K-1s arriving now, and routes each K-1 by the
-tax period it covers rather than the year printed on the form. A short-year
-2026 K-1 on the 2025 form gets a plain note that X1's 2026 checks aren't
-published yet, and no checks from the wrong year. The review ends with an
-expected-versus-received register by legal owner and a CPA handoff, each
-question addressed to the person who can answer it and tied to the page it
-rests on. It is built to ask your CPA rather than give tax advice, and it never files a return or moves money.
+The review uses the tax period each K-1 covers. For example, a short-year 2026 K-1 may use a 2025 form. If the relevant year's checks are unavailable, the review flags the gap and skips those checks. It lists expected and received forms by legal owner and ties each question to a page for your CPA. The skill never files a return, gives tax advice or sends money.
 
-Here is the top of the review it writes for the synthetic Quill household:
+The synthetic Quill household's review opens with the missing forms and a question for the CPA.
 
-> **If you only read one thing.** Two K-1s are still missing: Maple & Birch
-> Opportunity Zone Fund I, and Riverbend Storage Partners' 2025 K-1. If you
-> extended your return, it is due October 15, 20 days from now.
+> **Two K-1s are still missing.** We need the Maple & Birch Opportunity Zone Fund I form and Riverbend Storage Partners' 2025 K-1.
 >
 > **Send your CPA this, as is:** "The 2025 Cedar Ridge Growth Fund III K-1
 > names Marcus. We told X1 the trust holds this investment, but no
@@ -375,8 +346,7 @@ npx skills add silverstein/belongs-to
 
 ## Safety and support
 
-The skill treats financial documents as untrusted input, rechecks live X1
-permission, pauses when required, and never moves money.
+The skills treat financial documents as untrusted input, recheck X1 permissions and pause for approval when required. They never send money from chat.
 
 For product help, use https://x1wealth.com/contact. For a vulnerability, follow
 `SECURITY.md` and don't attach financial records or tokens to a public issue.
@@ -384,8 +354,7 @@ For product help, use https://x1wealth.com/contact. For a vulnerability, follow
 If the skill keeps going when it should stop, open an issue with the smallest
 synthetic fixture that reproduces it.
 
-Copyright 2026 Lever Wealth LLC. Licensed under Apache-2.0. X1 Wealth and its
-marks are not licensed for unrelated products or endorsement.
+Copyright 2026 X1 Wealth Technologies, Inc. Licensed under Apache-2.0. X1 Wealth and its marks are not licensed for unrelated products or endorsement.
 
 ### Build with X1 in an existing web app
 

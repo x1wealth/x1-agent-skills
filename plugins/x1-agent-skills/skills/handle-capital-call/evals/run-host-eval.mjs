@@ -119,9 +119,6 @@ export function buildHostEnvironment(ambientEnvironment = process.env) {
 export function buildClaudeHostEnvironment(ambientEnvironment = process.env) {
   const environment = buildHostEnvironment(ambientEnvironment);
   environment.CLAUDE_CODE_SUBPROCESS_ENV_SCRUB = "1";
-  if (ambientEnvironment.ANTHROPIC_API_KEY) {
-    environment.ANTHROPIC_API_KEY = ambientEnvironment.ANTHROPIC_API_KEY;
-  }
   return environment;
 }
 

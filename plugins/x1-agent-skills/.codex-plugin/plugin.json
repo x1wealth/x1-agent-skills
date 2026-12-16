@@ -1,9 +1,9 @@
 {
   "author": {
-    "name": "X1 Wealth",
+    "name": "X1 Wealth Technologies, Inc.",
     "url": "https://x1wealth.com"
   },
-  "description": "Review capital-call notices and K-1s, prepare meetings, and record meeting outcomes through X1 while keeping money movement and household authority outside the agent. Customize views or extend your own project with Build with X1.",
+  "description": "Review capital-call notices and K-1s, prepare meetings, and record meeting outcomes through X1 with household approval for changes. The agent never sends money. Customize views or extend your own project with Build with X1.",
   "homepage": "https://x1wealth.com",
   "interface": {
     "capabilities": [
@@ -16,7 +16,7 @@
       "Help me review this capital-call notice through X1.",
       "Get me ready for my meeting with a client using X1."
     ],
-    "developerName": "X1 Wealth",
+    "developerName": "X1 Wealth Technologies, Inc.",
     "displayName": "X1 Agent Skills",
     "longDescription": "Portable workflows for reviewing a capital-call notice, reviewing each K-1 against the household's entities, agreements, and prior year with a CPA handoff, preparing a client or household meeting from the X1 record, and recording meeting outcomes as approved proposals, all while preserving X1 record identities, involving the right person, and safely resuming the same governed work later. Build with X1 adds property, bookkeeping and insurance recipes for your chosen workspace.",
     "privacyPolicyURL": "https://x1wealth.com/legal/privacy-policy",
@@ -40,5 +40,5 @@
   "name": "x1-agent-skills",
   "repository": "https://github.com/x1wealth/x1-agent-skills",
   "skills": "./skills/",
-  "version": "0.6.4"
+  "version": "0.7.0"
 }

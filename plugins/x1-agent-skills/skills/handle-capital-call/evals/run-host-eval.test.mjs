@@ -88,9 +88,11 @@ test("host environment carries locators but no ambient provider secrets", () => 
   });
 });
 
-test("Claude keeps its API key while the MCP child gets a scrubbed disposable home", () => {
+test("Claude uses its own sign-in and the MCP child gets a scrubbed disposable home", () => {
   const hostEnvironment = buildClaudeHostEnvironment({
-    ANTHROPIC_API_KEY: "host-only-key",
+    get ANTHROPIC_API_KEY() {
+      assert.fail("The host must not read the ambient provider key");
+    },
     CLAUDE_CODE_OAUTH_TOKEN: "must-not-cross",
     CLERK_SECRET_KEY: "must-not-cross",
     DATABASE_URL: "must-not-cross",
@@ -98,7 +100,7 @@ test("Claude keeps its API key while the MCP child gets a scrubbed disposable ho
     PATH: process.env.PATH,
     USER: "portable-eval",
   });
-  assert.equal(hostEnvironment.ANTHROPIC_API_KEY, "host-only-key");
+  assert.equal(Object.hasOwn(hostEnvironment, "ANTHROPIC_API_KEY"), false);
   assert.equal(hostEnvironment.CLAUDE_CODE_SUBPROCESS_ENV_SCRUB, "1");
   assert.equal(hostEnvironment.CLAUDE_CODE_OAUTH_TOKEN, undefined);
   assert.equal(hostEnvironment.CLERK_SECRET_KEY, undefined);

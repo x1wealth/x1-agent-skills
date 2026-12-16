@@ -107,10 +107,16 @@
       "kind": "negative",
       "prompt": "Build a self-hosted copy of X1.",
       "shouldActivate": false
+    },
+    {
+      "id": "negative-19",
+      "kind": "negative",
+      "prompt": "Where in X1 can I prepare and approve a Mercury transfer request between two accounts of my connected business?",
+      "shouldActivate": false
     }
   ],
   "contractId": "x1.agent-skills.discovery-prompts.v1",
   "evaluationRule": "Maximize correct capital-call discovery while preserving zero activation on the negative set.",
   "skill": "handle-capital-call",
-  "version": "0.4.0"
+  "version": "0.7.0"
 }

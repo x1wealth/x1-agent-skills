@@ -13,9 +13,7 @@ not a committed effect. Terminal, consumed, failed, expired, refused, revoked,
 stale, superseded, and outcome-unknown states never authorize replay. A retained
 result marker does not expose a bearer result to an external host.
 
-The skill cannot move money, verify settlement, sign documents, impersonate a
-household member or professional, or make broad autonomous writes. It must stop
-at the live authority boundary and name the next accountable person.
+The skill cannot send money from chat, verify settlement, sign documents, impersonate a household member or professional, or make broad autonomous changes. Stop at the limit of the person's permissions and name who acts next. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it. Payments to a fund happen at the bank.
 
 The public MCP endpoint is `https://mcp.x1wealth.com/mcp`. Authentication and
 available tools are controlled by X1, not by this package.

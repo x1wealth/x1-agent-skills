@@ -44,10 +44,7 @@ An agent may be perfectly capable of drafting a message, creating a request, or
 calling a tool. That doesn't mean the connected person has permission to make
 the underlying commitment.
 
-X1 keeps those two questions separate. The agent can reason about the job. X1
-still decides which records and tools the signed-in person can use. Important
-steps can pause for first-party review, and money movement stays outside this
-skill.
+X1 checks which tools and records the signed-in person can use. The agent can draft the next step, but it cannot send money from chat. A household owner who is a paying or free-month member can prepare and approve a Mercury transfer request in X1 between two accounts of one connected Mercury business. The bank's approvers release it.
 
 An agent can be useful without pretending every available action is authorized.
 

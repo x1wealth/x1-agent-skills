@@ -77,3 +77,17 @@ The public baseline is `5aead3495cd6b03857b9842ecc1a46d9d68f0a8d`. This candidat
 The candidate passes all 60 package tests, including 13 builder adapter tests, all 41 deterministic oracle cases and all 74 negative mutations. Both package audits report zero findings at every severity. Both bundled synthetic MCP servers pass stdio initialization, tool listing and a capability call in local checks. The recorded 0.6.3 host qualification and signed 0.4.0 release evidence apply to the revisions they identify.
 
 Claude Code 2.1.337 remotely installed candidate `a936d443b61e2102a3838e9800b10afc1b3af18c` from GitHub in a fresh isolated configuration and upgraded a separate isolated 0.6.3 install from main `5aead3495cd6b03857b9842ecc1a46d9d68f0a8d` to the same candidate. Both matched all 81 tracked plugin files byte for byte, discovered six skills and stayed disabled, with zero agents or hooks. No model, connected workflow or sign-in was used. These receipts apply to the tested candidate. Final-commit remote installation remains a merge gate.
+
+## Marketplace 0.7.0 and the Claude directory
+
+The public baseline is `ba0b465ae7f04ec59ba4562ab7ae142649a70fab`. The Claude marketplace now resolves `x1-agent-skills@x1-wealth` to `plugins/x1-family-office`. We chose Option A to avoid duplicating the connector's `ask-household-record`, `handle-capital-call` and `prepare-meeting` skills. The Codex and Grok marketplaces still point to the six-skill package in `plugins/x1-agent-skills`. Its export manifest covers that folder only.
+
+The Claude sources came from X1 master `f5d7e697352fbe0ba7ba9e5647fd7c14b9b5f625`. All 12 source Markdown files and the icon were identical at the final source check against `41b5f11f46b89c32d32f8fc1f164cfd2488b4b39`.
+
+- `apps/mcp/openai-plugin/skills` supplied `review-k1` and `record-meeting-outcomes` with their references. The listing retains the K-1 season lookup. Both skills explain Mercury transfer requests and distinguish approval from completion.
+- `apps/web/public/build-with-x1/build-with-x1` supplied the unchanged `build-with-x1` instructions and six references.
+- `apps/mcp/openai-plugin/assets/x1-logo.png` supplied the unchanged 1024 by 1024 RGBA icon.
+
+The directory audit found four applicable issues in the imported instructions and references. A3 required full capability details, tool-specific write checks and current receipt enforcement values. A5 required the free connector's suggested filing path, X1 approval and status checks through `get_my_action_requests`. A6 corrected professional search arguments and how to use passage evidence. A7 added roster queries and pagination in both skills. The request status `pending_review` is distinct from the effective disposition `pending`. A1, A2 and A4 concern upload completion, thread summarization and meeting preparation, which these three skills do not perform.
+
+Claude Code 2.1.349 installed the candidate from a local marketplace and separately upgraded a local 0.6.4 install. Both remained disabled, matched all 17 files and listed three skills, one remote MCP server, zero agents and zero hooks. The six-skill package passed its inventory, tests and deterministic evaluations. These checks did not exercise a live member account, run a model or submit a directory listing. The signed 0.4.0 manifest, its publisher check and the pinned Grok release remain historical.

@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "description": "Official X1 Wealth agent skills",
-    "version": "0.6.4"
+    "description": "X1 Family Office for Claude",
+    "version": "0.7.0"
   },
   "name": "x1-wealth",
   "owner": {
-    "name": "X1 Wealth"
+    "name": "X1 Wealth Technologies, Inc."
   },
   "plugins": [
     {
-      "description": "Your family's own record in Claude: cited answers from your trusts, LLCs and policies, K-1 review with a CPA handoff, capital calls, and meeting follow-through. Build your own property, bookkeeping or insurance view.",
+      "description": "Review K-1s against your household record, draft meeting decisions and follow-ups for approval, and build custom financial views with the X1 Family Office connector.",
       "name": "x1-agent-skills",
-      "source": "./plugins/x1-agent-skills"
+      "source": "./plugins/x1-family-office"
     }
   ]
 }
