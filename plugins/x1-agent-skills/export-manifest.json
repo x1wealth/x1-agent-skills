@@ -563,7 +563,7 @@
   },
   "publicBaseline": "ba0b465ae7f04ec59ba4562ab7ae142649a70fab",
   "dependencySecurityQualification": {
-    "status": "source_tests_audit_and_stdio_verified_remote_install_pending",
+    "status": "source_tests_audit_and_disabled_remote_candidate_install_verified",
     "versions": {
       "@modelcontextprotocol/sdk": "1.32.0",
       "zod": "4.6.6",
@@ -584,6 +584,7 @@
     "sourceScope": "Dependency override, lockfile, license/SBOM and version metadata only; skill instruction files unchanged.",
     "privateSourceRevision": "cc06a2159fd3a284f72c587a31aa953e0405baf1",
     "lockSha256": "3ec8fc2be0df026d34003ba0d2954e030694cf0665ffd40c963cdb16a13a46e1",
+    "candidateRevision": "7d1c1f8f32870e943e4600b975939875f7f5dc9e",
     "tests": {
       "packageTests": 60,
       "builderAdapterTests": 13,
@@ -598,9 +599,9 @@
       "info": 0
     },
     "stdioSmoke": "Both bundled synthetic MCP servers initialized, listed tools and answered get_user_capabilities over stdio with SDK 1.32.0; no model or remote X1 call.",
-    "qualificationScope": "Frozen install, package tests, deterministic oracle and mutation cases, full and production dependency audits, and local synthetic stdio checks. Remote installation and upgrade remain pending. Historical receipts apply only to the revisions they identify.",
-    "nativeHost": "not_run",
-    "remoteUpgrade": "not_run"
+    "qualificationScope": "Frozen install, package tests, deterministic oracle and mutation cases, full and production dependency audits, local synthetic stdio protocol smoke checks, and disabled remote candidate fresh installation and upgrade. The recorded host checks apply to the candidate revision. Final-commit remote installation remains a merge gate. Historical signed release receipts apply to the artifact they identify.",
+    "nativeHost": "Claude Code 2.1.357 remote fresh install of 7d1c1f8f32870e943e4600b975939875f7f5dc9e matched all 81 files, discovered six skills and stayed disabled. No model or connected workflow ran.",
+    "remoteUpgrade": "Claude Code 2.1.357 remote upgrade from 0.6.4 to 7d1c1f8f32870e943e4600b975939875f7f5dc9e matched all 81 files, discovered six skills and preserved the disabled state. No model or connected workflow ran."
   },
   "historicalDependencySecurityQualificationV053": {
     "status": "source_inventory_tests_and_isolated_local_install_verified_remote_install_pending",
