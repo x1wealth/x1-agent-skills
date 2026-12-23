@@ -582,8 +582,7 @@
     "historicalReleaseReceiptsApply": false,
     "connectedWorkflow": "not_run",
     "sourceScope": "Dependency override, lockfile, license/SBOM and version metadata only; skill instruction files unchanged.",
-    "privateSourceRevision": "9acc578d728d2efd4a60b459293cedb630295b9c",
-    "privateSourceScope": "Builder and baseline templates only. The public lockfile updates Hono from 4.13.17 to 4.13.26.",
+    "privateSourceRevision": "cc06a2159fd3a284f72c587a31aa953e0405baf1",
     "lockSha256": "3ec8fc2be0df026d34003ba0d2954e030694cf0665ffd40c963cdb16a13a46e1",
     "tests": {
       "packageTests": 60,

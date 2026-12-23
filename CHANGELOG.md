@@ -2,7 +2,7 @@
 
 ## 0.6.5 - 2026-12-23
 
-- Raise Hono to 4.13.26 through a package override to fix [GHSA-fchq-xxfc-3c5m](https://github.com/advisories/GHSA-fchq-xxfc-3c5m) (CVE-2026-154431), a path handling issue in the AWS Lambda adapters. The MCP SDK pulls in Hono. Both bundled synthetic servers use stdio. The license inventory, SBOM and plugin file hashes reflect the update. Skill instructions and the disabled-by-default connection are unchanged.
+- Raise Hono to 4.13.26 through a package override to fix [GHSA-fchq-xxfc-3c5m](https://github.com/advisories/GHSA-fchq-xxfc-3c5m) (CVE-2026-154431), path confusion from the Host header in the AWS Lambda adapters. The MCP SDK pulls in Hono. Both bundled synthetic servers use stdio. The license inventory, SBOM and plugin file hashes reflect the update. Skill instructions and the disabled-by-default connection are unchanged.
 
 ## 0.6.4 - 2026-12-06
 
